@@ -42,6 +42,9 @@ I'm part of the team that built these systems for Sindh Agriculture University:
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
+| 🏫 **EduLance — Smart School ERP (Web + Android)** | Multi-school SaaS ERP with a super admin panel, school-code login and a native **Android app**; in-app account deletion, privacy and terms pages, prepared for **Google Play** launch | PHP, MySQL, REST API, Java (Android) | — |
+| 🛠️ **TCMS — Training Center Management System** | Deployed at **STI Gambat**. Admissions, installment-based fees and receipts, PDF **student ID cards**, Excel/CSV import of old students, role-based portals (admin, trainer, receptionist, student), complaints and SMS/WhatsApp fee reminders | PHP, MySQL, PDF generation | — |
+| 🧾 **SaaS POS System** | Multi-business point of sale for retail, restaurants and hotels: products, stock, customers, tables, staff permissions and receipts. **Works offline (PWA)** and syncs sales when back online; licence-key protection for the code | PHP, MySQL, JavaScript, IndexedDB, Service Worker | — |
 | 🏋️ **Gym Management SaaS + Android App** | Multi-tenant SaaS for gyms: members, memberships, payments, attendance, trainers and billing. Token-secured REST API with role-based access, plus a native Android app. Verified with **224 automated API tests** | PHP, MySQL, REST API, Java, OkHttp, Gson | [Live demo](https://demo.techlancepvt.com/gyms/gymsaas/) |
 | 🛒 **VinPremium UK** | Online ordering platform with **Stripe Checkout** and signature-verified webhooks, admin panel, security hardening and technical SEO | PHP (MVC), MySQL, Stripe | [vinpremium.uk](https://vinpremium.uk) |
 | 🐄 **AnimalCare AI** | Animal identification and health monitoring using **Gemini AI image analysis**, vaccination records, medicine reminders and health dashboards | PHP, MySQL, Gemini API, Chart.js | — |
